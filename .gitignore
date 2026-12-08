@@ -1,0 +1,13 @@
+# Generated blog posts, assets, and research outputs
+out/20[0-9][0-9]*/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node / Logs
+node_modules/
+*.log
+.env
+.env.*
